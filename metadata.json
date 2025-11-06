@@ -1,0 +1,5 @@
+
+{
+  "name": "AI Resume Screening Platform",
+  "description": "An AI-powered platform to screen candidate resumes against job descriptions, providing match scores, summaries, and key insights using the Gemini API."
+}
